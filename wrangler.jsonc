@@ -1,0 +1,12 @@
+{
+  "name": "workerd-rpc-stub-crash-repro",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-04-01",
+  "workflows": [
+    {
+      "name": "MY_WORKFLOW",
+      "binding": "MY_WORKFLOW",
+      "class_name": "MyWorkflow"
+    }
+  ]
+}
